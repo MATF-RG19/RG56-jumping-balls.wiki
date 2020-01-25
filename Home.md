@@ -1,0 +1,77 @@
+## Uvod:
+
+Sadrzaj fajla progress.txt koji je azuriran iz nedelje u nedelju i schreenshot-ovi na jednom mestu
+
+
+## 1. nedelja:
+
+-dodata osnovna scena (tri trake i dve lopte)
+
+![1. nedelja](https://github.com/MATF-RG19/RG56-jumping-balls/blob/master/Screenshots/1.png)
+
+
+## 2. nedelja:
+
+-odradjene animacije skoka i pomeranja levo i desno za obe loptice
+
+![2. nedelja](https://github.com/MATF-RG19/RG56-jumping-balls/blob/master/Screenshots/2.gif)
+
+## 3. nedelja:
+
+-generisanje i animacija prepreka 
+
+![3. nedelja](https://github.com/MATF-RG19/RG56-jumping-balls/blob/master/Screenshots/3.gif)
+
+## 4. nedelja: 
+
+-detekcija kolizija i ostalh stanja koja prekidaju igru
+
+-poboljsano generisanje prepreka (sada se mogu naci u dva reda po vertikali)
+
+-poboljsano kretanje igraca, sada se aniamcije loptica medjusobno ne prekidaju i glatko se pomeraju
+
+![4. nedelja](https://github.com/MATF-RG19/RG56-jumping-balls/blob/master/Screenshots/4.gif)
+
+## 5. nedelja:
+
+-dodato osvetljenje
+
+-dodate odgovarajuce poruke na pocetku i kraju igre
+
+-dodata start animacija (spustanje kamere u odgovarajucu poziciju) pri prvom pokretanju igre
+
+-dodat brojac poena 
+
+-brzina prepreka se sada pocevaca svaki put kada igrac osvoji odredjen broj poena, brzina se moze videti u gornjem desnom uglu tokom igre
+
+![5. nedelja](https://github.com/MATF-RG19/RG56-jumping-balls/blob/master/Screenshots/5.gif)
+
+## 6. nedelja:
+
+-dodate teksture objekata (nema teksture na lopticama da bi se videlo da ima osvetljenja u igrici)
+
+-dodata pozadina (nebo)
+
+-dodata je animacija za loptice kada neka od njih ispadne sa trake
+
+![6. nedelja](https://github.com/MATF-RG19/RG56-jumping-balls/blob/master/Screenshots/6.gif)
+
+## 7. nedelja:
+
+-dodat health sistem. Igrac na pocetku ima 3hp i svaki sudar sa preprekom umanjuje hp za 1.
+
+-Na svakih 16 poena moze se pojaviti hp drop i ako ga igrac pokupi dodaje mu se 1hp (max je 3). Preostali hp se vidi u gornjem levom uglu
+
+-Bez obzira na preostali health igra se prekida ako neka od loptica ispadne sa terena
+
+-sada se pri pauziranju vidi tekst 'PAUSED' a skor, brzina i hp ostaju prikazani sto ranije nije bio slucaj.
+
+-Popravljen bag gde pauziranje ne zaustavlja animaciju skoka loptica
+
+![7. nedelja](https://github.com/MATF-RG19/RG56-jumping-balls/blob/master/Screenshots/7.gif)
+
+
+
+
+
+
